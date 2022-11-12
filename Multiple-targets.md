@@ -1,7 +1,8 @@
 To create more targets, simply create more catefiles in the `cate` directory.
 
 An example for a multi-library project
-```cate/
+```
+cate/
 	|_ castle_static.cate
 	|_ castle_dynamic.cate
 	|_ thorn_static.cate
